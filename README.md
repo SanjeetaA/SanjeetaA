@@ -63,7 +63,7 @@ I enjoy turning ideas into working projects, experimenting with new technologies
 **2. NekoPixelAI Agency**
 - A web development project.
 - Built using HTML, CSS and JavaScript.
-- Focused on modern UI, responsive layouts and user experience.
+<!-- - Focused on modern UI, responsive layouts and user experience. -->
 
 ---
 
